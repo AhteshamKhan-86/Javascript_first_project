@@ -1,13 +1,83 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
+  <head>
+    <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Apna dhandha</title>
-    <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
-</head>
-<body>
-    
-</body>
+    <script src="https://cdn.tailwindcss.com"></script>
+        <link
+      href="https://fonts.googleapis.com/css2?family=Poppins&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <style>
+    .completed .custom-cheakbox{
+      background-color: green;
+      border-color: green;
+    }
+    .completed .goal-input {
+      color: green;
+      text-decoration: line-through;
+    }
+    .Error-label{
+      display: none;
+    }
+    .show-error .Error-label{
+      display: block;
+    }
+    .progress-value{
+      width: 0;
+      overflow: hidden;
+    }
+  </style>
+  <body class="font-poppins justify-center flex">
+    <main>
+      <h1 class="font-bold flex justify-center md:text-6xl text-4xl text-green-600 py-[18px]">
+        Focus on <span class="text-amber-900 pl-2">Today</span>
+      </h1> 
+      <div class="container  to-slate-400 p-5 rounded-md shadow-2xl  md:w-auto w-80">
+        <div class="flex items-center">
+          <h4 class="text-xl font-bold">Today</h4>
+          <img class="w-12 ml-2 h-12 animate-spin duration-[10s]" src="sun.svg" alt="Rotating" />
+        </div>
+        <p class="progress-label text-[#858585] text-xs py-4">
+          Raise the bar by completing your goals!
+        </p>
+        <div class="progress-bar h-4 max-w-full bg-gray-200 rounded-md">
+          <div class="progress-value transition-all duration-700 ease-in-out h-full bg-green-500 rounded-xl"><span class="text-xs pl-2 text-white font-semibold flex items-center">2/3 completed</span></div>
+          <p class="Error-label text-xs text-red-500 py-3 absolute">Please set all the 3 goals!</p>
+        </div>
+        <div class=" flex pl-2 h-14 items-center bg-[#FFFFFF] border rounded-md md:mt-10 mt-16">
+          <div class="custom-cheakbox cursor-pointer flex items-center h-4 w-4 text-white font-bold rounded-full border"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" alt="cheak-icon" class="lucide lucide-check-icon lucide-check"><path d="M20 6 9 17l-5-5"/></svg></div>
+          <input
+            id="first"
+            class="goal-input rounded-md outline-none ml-2 w-full placeholder:text-xs p-2"
+            type="text"
+            placeholder="Add new goal... "
+          />
+        </div>
+        <div class=" flex pl-2 my-7  h-14 items-center bg-[#FFFFFF] border rounded-md">
+          <div class="custom-cheakbox cursor-pointer flex items-center text-white h-4 w-4 rounded-full border "><svg xmlns="http://www.w3.org/2000/svg" width="15" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" alt="cheak-icon" class="lucide lucide-check-icon lucide-check"><path d="M20 6 9 17l-5-5"/></svg></div>
+          <input
+            id="second"
+            class="goal-input rounded-md outline-none ml-2 w-full placeholder:text-xs p-2"
+            type="text"
+            placeholder="Add new goal... "
+          />
+        </div>
+        <div class=" flex pl-2 h-14 items-center bg-[#FFFFFF] border rounded-md">
+          <div class="custom-cheakbox cursor-pointer flex items-center text-white h-4 w-4 rounded-full border "><svg xmlns="http://www.w3.org/2000/svg" width="15" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" alt="cheak-icon" class="lucide lucide-check-icon lucide-check"><path d="M20 6 9 17l-5-5"/></svg></div>
+          <input
+            id="third"
+            class="goal-input rounded-md outline-none ml-2 w-full placeholder:text-xs p-2"
+            type="text"
+            placeholder="Add new goal..."
+          />
+        </div>
+        <p class="last-label font-poppins my-10 justify-center flex text-sm font-bold underline underline-offset-2">“Move one step ahead, today!”</p>
+        <p class="text-sm flex justify-center text-gray-700">Developed by  Ahtesham khan   ❤️ </p>
+      </div>
+    </main>
+  </body>
 </html>
